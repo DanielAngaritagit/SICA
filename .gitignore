@@ -1,0 +1,9 @@
+# Excluir un archivo Gemini CLI
+GEMINI.md
+
+# Excluir todos los archivos de Python
+*.py
+
+# Excluir todos los archivos de excel
+uploads/*.xlsx
+uploads/*.csv

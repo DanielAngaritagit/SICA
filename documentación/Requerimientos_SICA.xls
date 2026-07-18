@@ -1,0 +1,136 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Sofia (AI)</Author>
+  <Created>2026-02-22T00:00:00Z</Created>
+  <Company>Universidad Cooperativa de Colombia</Company>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="sHeader">
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="12" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#D9D9D9" ss:Pattern="Solid"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+  </Style>
+  <Style ss:ID="sWrap">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Funcionales">
+  <Table>
+   <Column ss:Width="160"/>
+   <Column ss:Width="380"/>
+   <Column ss:Width="180"/>
+   <Row ss:Height="20">
+    <Cell ss:StyleID="sHeader"><Data ss:Type="String">Categoría</Data></Cell>
+    <Cell ss:StyleID="sHeader"><Data ss:Type="String">Requerimiento Funcional</Data></Cell>
+    <Cell ss:StyleID="sHeader"><Data ss:Type="String">Módulos Involucrados</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Autenticación y Usuarios</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">El sistema debe permitir el inicio y cierre de sesión seguro.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">login.php, logout.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Autenticación y Usuarios</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Administración de usuarios habilitados (visualizar, crear, actualizar, eliminar permisos).</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">usuarios.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Gestión del Personal</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Operaciones CRUD para la gestión de empleados en la institución.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">empleados.php, empleado_form.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Gestión del Personal</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Asignación, manejo y filtrado de cargos, posiciones y roles.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">empleados.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Carga Masiva</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Procesamiento de importación de registros de asistencia vía archivos de Excel.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">carga_masiva.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Carga Masiva</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Detección y creación automática de empleados nuevos si el documento no está registrado.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">carga_masiva.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Registro de Asistencia</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Almacenar de forma persistente hasta cuatro marcas de tiempo por día (ingresos y salidas).</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">asistencia_form.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Registro de Asistencia</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Soporte para el ingreso, edición, corrección o control manual de la asistencia.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">asistencia_form.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Administración de Horarios</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Asignación, creación y modificación de horarios laborales por persona.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">horarios.php, horario_form.php, add_schedule.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Reportes y KPIs</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Generar y desplegar visuales de reportes descriptivos de asitencia general.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">reportes.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Reportes y KPIs</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Aplicación de filtros de registros cruzados (por ejemplo, buscar asistencia por cargo).</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">reportes.php</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Mantenimiento de Datos</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Módulo para rutinas y verificaciones de duplicados, incongruencias o mala inserción de datos.</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">analyze_duplicates.php, check_docs.php</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+ <Worksheet ss:Name="No Funcionales">
+  <Table>
+   <Column ss:Width="160"/>
+   <Column ss:Width="560"/>
+   <Row ss:Height="20">
+    <Cell ss:StyleID="sHeader"><Data ss:Type="String">Categoría</Data></Cell>
+    <Cell ss:StyleID="sHeader"><Data ss:Type="String">Requerimiento No Funcional</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Rendimiento y Memoria</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Procesamiento escalable de archivos Excel masivos en la carga (hasta 21 MB) sin cierres forzados por límites de memoria o PHP.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Identidad y Usabilidad</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Interfaces visuales regidas netamente bajo el manual gráfico y la identidad de la Universidad Cooperativa de Colombia (UCC).</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Compatibilidad</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Operatividad en servidor web local en plataforma Windows mediante tecnología servidor de Apache 24 e interpretador base PHP.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Arquitectura</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Categorización estricta bajo directorios modulares responsables (/config, /database, /includes, /lib, /assets) para la separación limpia del código.</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="1">
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Persistencia de Datos</Data></Cell>
+    <Cell ss:StyleID="sWrap"><Data ss:Type="String">Disposición de las estructuras para instanciación con scripts de migración y sembrado (migrate_db.php, install_db.php).</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>

@@ -1,0 +1,472 @@
+
+Archivo de audio
+Nuevos Requerimientos.m4a
+
+Transcripción
+00:00:06 Orador 1
+Entonces, lo primero es que acá en el tema de los empleados, en la creación de los empleados, cuando uno le da en la opción creo que es de crear un empleado, de agregar un empleado.
+00:00:22 Orador 2
+No está la opción de crear.
+00:00:24 Orador 1
+Bueno, dele acá en editar, toda esa información
+00:00:29 Orador 1
+El cargo de todo esto lo debe traer directamente del archivo que se carga de solución humana, pero no me lo debe permitir ahí modificar nada.
+00:00:39 Orador 1
+Se debe cargar directamente de gestión humana.
+00:00:41 Orador 1
+Sí, y él debe traer directamente el horario asignado directamente a gestión humana.
+00:00:47 Orador 1
+O sea, no debe, no debe permitirle esto seleccionarlo, sino que él ya debe traer el horario con el que Natalia nos lo entrega.
+00:00:53 Orador 1
+A ese horario es donde yo le asigno modificaciones.
+00:00:57 Orador 1
+Entonces, por ejemplo, Edison tiene un horario normal, entonces acá ya no aparece seleccionar horarios, sino que ya debe caer.
+00:01:05 Orador 1
+Exacto, ya debe traerme el horario, lo debe traer, pero yo le voy a asignar modificaciones a ese horario.
+00:01:11 Orador 1
+Entonces yo le asigno un turno rotativo.
+00:01:13 Orador 1
+Entonces ese turno rotativo debe traerlos los que están en el reglamento interno de trabajo, que ahorita yo los voy a pedir a Natalia.
+00:01:25 Orador 1
+y adicional, turnos diferentes a los del reglamento interno de trabajo.
+00:01:32 Orador 1
+Por ejemplo, el reglamento interno de trabajo para los auxiliares de TI de patrnología dice que deben haber solamente dos turnos, uno que va de 6 de la mañana a 3 de la tarde y uno que va de 1 de la tarde a 9 de la noche.
+00:01:48 Orador 1
+Pero puede que por la dinámica de la misma oficina, a mí un día no me va a servir
+00:01:54 Orador 1
+Que César me cumpla de 6 de la mañana a 3 de la tarde, sino que necesito que César me cumpla de 7:30 a 12 y de una a 5:30.
+00:02:04 Orador 1
+Entonces esa modificación me la permite asignar.
+00:02:09 Orador 1
+Entonces con esa, con esa luego que me permite hacer esa asignación, esa asignación de turnos nada más se la debe permitir al usuario de Natalia, al usuario de gestión humana después de esa asignación.
+00:02:24 Orador 1
+El sistema también me debe permitir, no sé en qué parte está de o si hay una nueva de agregarles novedades a esos horarios, sí, o a los turnos que yo tenga establecidos.
+00:02:38 Orador 1
+Por ejemplo, yo tengo mi horario de 8 a 12 y de 2 a 7, pero me llegó una delegación de la directora mañana en la que de 10 a 12 debo estar en la Cámara de Comercio.
+00:02:51 Orador 1
+entonces.
+00:02:53 Orador 1
+Natalia debe entrar y registrarme esa novedad que yo voy a estar mañana de 7 a 12 por fuera de la universidad en ese evento, de tal forma en que el sistema no me marque el retardo porque no hubo retardo.
+00:03:10 Orador 1
+Sí, le voy a cambiar el ejemplo.
+00:03:12 Orador 1
+Yo mañana tengo una reunión en Cemprende y la tengo de 8 a 10 de la mañana.
+00:03:17 Orador 1
+Quiere decir que a la universidad yo voy a marcar a las 10:00 de la mañana.
+00:03:20 Orador 1
+Pero porque antes estoy haciendo funciones laborales por fuera de la institución.
+00:03:26 Orador 1
+Entonces Natalia debe registrarme esa novedad en el sistema para que el día ese a mí no me no me marque el retardo porque no hubo retardo.
+00:03:36 Orador 1
+Sí, al contrario, me marca el retardo si yo digo que tenía que estar de 10 a 12 y no llegué a las 12:00, sino llegué a las 12:01 eso es lo otro.
+00:03:46 Orador 1
+Los retardos se marcan con 1 minuto adicional, entonces.
+00:03:50 Orador 1
+Yo pienso que más que marcar el retardo y una ocasión donde nos diga cuántos minutos o tiempo se retardó en llegar.
+00:03:59 Orador 1
+Sí, bueno, es en el tema de las novedades, en el tema de lo mismo de los permisos y las y las y las incapacidades, quedé exactamente igual.
+00:04:10 Orador 1
+Entonces el sistema debe permitirme uno señalar eso manualmente, modificar eso manualmente.
+00:04:16 Orador 1
+O que yo le cargue la información manual de todos los empleados con esas novedades.
+00:04:21 Orador 2
+¿Se podría ser ambas?
+00:04:23 Orador 1
+No, que sean las ambas, que lo registre manualmente, pero adicional que a través del módulo de novedades, yo creía que nos tocaría crear un módulo diferente que diga novedades de registro en donde se cargan todas esas novedades, por ejemplo, los que están de permiso hoy, que están de permiso de mañana, perdón, los que están de permiso mañana no les va a marcar ningún retardo.
+00:04:44 Orador 1
+Porque están de permiso.
+00:04:46 Orador 1
+Entonces no les debe marcar ese tipo de retardo.
+00:04:51 Orador 1
+Si debe haber un módulo de solamente novedades, lo otro, el todo lo hace Natalia, todo lo hace Natalia.
+00:05:03 Orador 1
+No me interesa, pero eso lo debe permitir el sistema.
+00:05:09 Orador 1
+Exacto.
+00:05:09 Orador 1
+O sea, yo lo que necesito mostrarle a la ingeniera es que.
+00:05:12 Orador 1
+Miren, no es el computador, no es el sistema, no es la persona.
+00:05:19 Orador 1
+Lo otro es que el sistema, bueno, eso sí lo veo que me permita sacar reportes a tiempo.
+00:05:26 Orador 1
+Por ejemplo, yo quiero conocer ahoritica, entonces cargo el archivo y una vez me marca ahí que me haga las validaciones que nosotros, el error que encontramos la vez pasada en la que sí, en la que cuando yo la modificaba, él no me dejaba modificar porque me mostraba un error.
+00:05:42 Orador 1
+¿Y así ya está, no?
+00:05:43 Orador 1
+Bueno, entonces corríjalo, recuerde, esos datos no se pueden, no se pueden modificar, eso solamente se carga, o sea, hasta ahora nada, nada, todo, incluso esos datos no los necesitamos, o sea, dejar los datos que solo necesitamos de la persona, que necesitamos de la persona, el nombre, el ID, el cargo, sí, el horario, no necesitamos más, o sea, esos datos para que esos datos están de gestión humana y se carga.
+00:06:11 Orador 1
+En el tema de reportes, bueno, que me que me muestre los reportes, que me deje ver quién llegó tarde, quién no marcó a otra cosa que me muestre el dispositivo en donde marcó.
+00:06:26 Orador 1
+Sí, creo que el archivo genera.
+00:06:29 Orador 1
+Hay un espacio del archivo donde él me dice en qué dispositivo marcó, porque como ahoritica hay tantos dispositivos.
+00:06:43 Orador 1
+Sí, creo que sí, espérame acá, claro, porque es que puede ser que la persona diga esto, no es que me está marcando previsto, pero es que yo no marqué en el de la 33, yo marqué en el de Mega Mod.
+00:06:56 Orador 1
+Sí, incluso se nos está presentando que nos dice no, pero yo sí marqué.
+00:07:01 Orador 1
+Entonces ya nos ha tocado mirar la cámara a ver si fue que el dispositivo falló.
+00:07:16 Orador 1
+Pero tristemente se da, mírelo, acá está, sí, mire, punto de verificación, huellero uno.
+00:07:26 Orador 1
+Mire, entrada megamol, huellero dos, o sea, lo que me toca modificar es a mí el nombre de los huelleros, pero ahí sí está, mire, entrada megamol.
+00:07:35 Orador 1
+Entonces eso?
+00:07:39 Orador 2
+Aquí ponerle un campo extra con el nombre del.
+00:07:43 Orador 1
+Sí.
+00:07:46 Orador 1
+En el reporte de las novedades que también me permitan descargar.
+00:07:49 Orador 1
+¿Cuáles son las novedades que se dieron?
+00:07:53 Orador 2
+Importar y exportar novedades.
+00:07:55 Orador 1
+Sí, importar y exportar novedades con el registro que se dio.
+00:07:59 Orador 1
+El que me permita descargar los reportes.
+00:08:08 Orador 1
+Bueno, yo lo estoy viendo de la persona.
+00:08:10 Orador 1
+En un tiempo determinado también me los permite descargar.
+00:08:14 Orador 1
+Quiero ver todos mis reportes del año pasado, entonces le selecciono del primero de enero al 31 de diciembre, ah me marca y ah mismo que llegaron tarde..
+00:08:25 Orador 2
+Por eso usted selecciona la persona, el cargo y automáticamente le generaliza.
+00:08:31 Orador 1
+Bueno, en ese caso esto no sería necesario.
+00:08:34 Orador 1
+Esa información me la voy a mostrar.
+00:08:36 Orador 1
+O sea, yo acá nada más debo seleccionar fecha de inicio, fecha final y el empleado.
+00:08:42 Orador 1
+Ya la demás información, él me la debe mostrar en el reporte.
+00:08:46 Orador 1
+¿Por qué?
+00:08:46 Orador 1
+Porque yo puedo y también me daba, debe dar la opción.
+00:08:51 Orador 1
+Esto de pronto seleccionar, no, yo creo que ahí tendríamos que modificarlo porque ahí él me permite, me debe permitir descargar el deporte por empleado, hacerlo así tal cual, pero si yo quiero descargar el reporte por dependencia.
+00:09:09 Orador 1
+también debe permitirlo, pero que uno no dependa del otro.
+00:09:12 Orador 1
+¿Si me entiende?
+00:09:13 Orador 1
+Entonces, por ejemplo, el del empleado, puntualmente el empleado, y que una vez se inhabiliten estas.
+00:09:21 Orador 1
+Si yo quiero el de dependencia, el de la dependencia y que se inhabiliten estas.
+00:09:26 Orador 1
+O si yo quiero por cargo, que me muestre todos los cargos.
+00:09:30 Orador 2
+Por ejemplo, podemos hacer cambiar este por filtro y que después se genere, por ejemplo, cargo.
+00:09:39 Orador 2
+Facultad, dependencia y empleado para que no esté todos los botones.
+00:09:45 Orador 1
+Sí, o sea, cambiar este filtro, digamos acá seleccione el tipo de reporte, entonces uno por empleado, por facultad, por empleado o por cargo.
+00:09:55 Orador 1
+Yo creía que, por empleado, por cargo o por dependencia.
+00:09:59 Orador 2
+Usted selecciona uno.
+00:10:00 Orador 1
+Y se cambia, exacto, selecciona uno y ahí sí el dato que necesita para eso.
+00:10:04 Orador 1
+Entonces sería, por ejemplo, si selecciona empleado, ahora sí se el empleado, si selecciona el cargo, los cargos, si selecciona la dependencia, las dependencias.
+00:10:16 Orador 1
+¿Esta exportación me la hace en Excel?
+00:10:20 Orador 2
+No en este punto.
+00:10:21 Orador 1
+No déjeselo en Excel porque doña doña apuradito maneja Excel.
+00:10:26 Orador 2
+Sí, porque esto es de este plano.
+00:10:30 Orador 1
+Yo no entiendo, ya no debería tener más desarrollado.
+00:10:34 Orador 1
+Bueno, y acá hay muchas cosas que no entendemos.
+00:10:40 Orador 1
+Pasa como con el muchacho de ayer que nosotros decíamos por qué va en séptimo semestre y el muchacho no sabe si entrar en una tabla en Word se supone que ha presentado trabajos de ahí atrás.
+00:10:51 Orador 1
+Es algo muy parecido.
+00:10:52 Orador 1
+Acá hay un tema de conflictos de intereses que vienen de Medellín, entonces.
+00:10:59 Orador 1
+Por eso es por lo que toca buscar las herramientas de buscar.
+00:11:04 Orador 1
+No es porque ahoritica ella se escuda en que no puede prestar la información porque no tiene el sistema, porque no sabe sacar los reportes, porque sí.
+00:11:13 Orador 1
+Entonces se le ha ido viniendo, solucionando las cosas.
+00:11:15 Orador 1
+Por ejemplo, antes decía que era porque el sistema no servía y no era porque el sistema no servía, era porque ella no sabía descargar los reportes.
+00:11:23 Orador 1
+Entonces la genera y dijo listo, de ahora en adelante los va a descargar ebook, usted solamente va a consultar.
+00:11:29 Orador 1
+Se los he descargado y aparte ahora la consulta dice, no es que es mucha información para yo generar toda la información, yo necesito un sistema.
+00:11:37 Orador 1
+Entonces la idea es entregarle este sistema para que ella y la ingeniera que tuvimos le dijo clarito, esto depende, si usted carga la información diariamente, si no va a cargar los reportes, no va a servirle, porque pues afortunadamente con la ingeniera es ingeniera de sistemas.
+00:11:57 Orador 1
+Pues ella conoce cómo funciona el sistema de información.
+00:12:00 Orador 1
+Entonces ella fue clara en decirle si es usted, no lo alimenta diariamente o no le da la información, él no le va a servir.
+00:12:10 Orador 1
+Exacto, y que me y que de todas formas me genera, aparte de ese reporte que es centralizado, que me genera el reporte general de todos los empleados con toda la información.
+00:12:20 Orador 2
+O sea, si usted no selecciona ningún filtro, ya exportar se genera como tal la información Listo.
+00:12:30 Orador 1
+¿Esto acá qué acciones me genera?
+00:12:33 Orador 2
+Es por ejemplo, si llego tarde, ponerle la observación del por qué?
+00:12:40 Orador 1
+Pero ya no debería, porque recuerda que se debe estar en las novedades Entonces esa parte de observaciones se debería.
+00:12:50 Orador 1
+Si llega tarde, llega tarde.
+00:12:53 Orador 1
+Está grabando.
+00:12:59 Orador 1
+Entonces esto sí, o sea, si llegó tarde, llegó tarde.
+00:13:03 Orador 1
+Más bien de pronto lo que lo que no, pero ya está eso.
+00:13:08 Orador 2
+¿Qué cosa?
+00:13:09 Orador 1
+No, yo decirle, generarle el reporte diario a los que llegaron tarde, pero no, porque dentro y lo generé.
+00:13:15 Orador 1
+Muestra de gestión de usuarios.
+00:13:18 Orador 1
+Bueno, entonces en ese caso el tema de horarios, mírame otra vez por módulo, vamos al de empleados, eso me tiene que mostrar.
+00:13:27 Orador 1
+¿Qué era lo que hacía esto?
+00:13:30 Orador 2
+La facultad de independencia, pero en el archivo salen así.
+00:13:39 Orador 2
+No sale, por ejemplo, enfermería.
+00:13:43 Orador 1
+Pero yo pienso que con dejarle el nombre y el cargo es necesario.
+00:13:50 Orador 2
+Y ahí uno que otro que no tienen cargo.
+00:13:54 Orador 2
+Ahí le tocaría a Natalia.
+00:13:55 Orador 1
+No, pero con el archivo que ella nos va a cargar, ahí viene el cargo.
+00:14:08 Orador 1
+Y en acciones editar, pues ya se quita.
+00:14:15 Orador 1
+O bueno, ahí es donde podemos modificar los horarios.
+00:14:18 Orador 2
+El horario rotativo y ya.
+00:14:21 Orador 2
+Porque esto no se va a modificar.
+00:14:23 Orador 1
+Eso se quita y ahí lo que vamos a traer es solamente el nombre, la persona, el horario y las modificaciones que pueda tener ese horario.
+00:14:34 Orador 1
+Ah, aparte, tenga en cuenta que esa también la valoración se da.
+00:14:37 Orador 1
+Hay turnos que cuando yo le voy a asignar turnos diferente al horario que tiene, él me debe permitir que ese turno se le asigne por un tiempo específico.
+00:14:49 Orador 1
+Por ejemplo, yo puedo asignarle
+00:14:51 Orador 1
+Que Lucho va a estar en el turno de 3 de la de 1:00 de la tarde a 9 de la noche, desde el primero de mayo hasta el 26 de mayo?
+00:14:59 Orador 2
+Ahí está desde hasta y las horas.
+00:15:03 Orador 1
+Las horas, como así.
+00:15:05 Orador 2
+O sea, desde, por ejemplo, desde hoy hasta el 7 entra de.
+00:15:13 Orador 1
+Ah, OK, hasta tal fecha.
+00:15:16 Orador 1
+Entonces él ya para que me empezar y automáticamente él después de esa fecha va a tomar el turno que tiene cargado por defecto.
+00:15:23 Orador 1
+¿Por qué?
+00:15:24 Orador 1
+Porque es que se va a cargar una sola plantilla con todos los horarios.
+00:15:29 Orador 1
+A esos horarios es que se les van a presentar, se les va a pagar esas novedades.
+00:15:33 Orador 1
+Entonces, el sistema puede tener en cuenta esas novedades.
+00:15:39 Orador 1
+Listo, hay horarios, ahí estamos, eso prácticamente se quita porque eso se
+00:15:46 Orador 1
+O sea, bueno, o debe mostrarlo como de forma informativa, porque no le permite editarlo.
+00:15:53 Orador 1
+Porque acuérdense que las modificaciones vamos a hacer es sobre la persona, no sobre el cargo.
+00:16:00 Orador 2
+Cuando cargo el archivo de horarios, solamente se generan así porque no tienen diferencias como tal en el nombre.
+00:16:08 Orador 1
+¿Cómo así?
+00:16:09 Orador 2
+O sea, hay varios con el nombre administrativo, pero las entradas cambian.
+00:16:18 Orador 2
+mismo nombre, pero diferentes horas y eso genera el conflicto.
+00:16:23 Orador 1
+Debemos de establecer una sola plantilla, o sea, establézcanme la plantilla que necesitamos para que ellas nos registren esa información.
+00:16:34 Orador 1
+Por ejemplo, por eso le decía yo que entonces en este caso no se podría sacar ese reporte así porque.
+00:16:44 Orador 1
+Como se va a cargar el horario a la persona y, sobre ello, se hace modificaciones, el horario no es no estar asignado a un cargo, a estar asignado a una persona.
+00:16:55 Orador 2
+Entonces este módulo se.
+00:16:57 Orador 1
+Sí, ese módulo se quitaría porque es que no vamos a hacer ningún, o sea, el horario no se asigna al cargo, se asigna a la persona.
+00:17:04 Orador 1
+Entonces pueden haber como se nos está presentando, pueden haber varios cargos con diferentes horarios y no queremos eso, deben haber personas con diferentes horarios.
+00:17:15 Orador 1
+Bueno, no hay ningún problema, reporte las modificaciones que yo le comenté en gestión de usuarios.
+00:17:23 Orador 1
+Entonces, lo que le digo al administrador del sistema, yo puedo hacer lo que quiera.
+00:17:27 Orador 1
+Natalia es la única que puede realizar modificaciones a los turnos.
+00:17:31 Orador 1
+Lo mismo, no sé si dentro de esas novedades tenga podamos incluirle esto, la asignación de las de horas extras.
+00:17:48 Orador 1
+Yo creo que sí, o sea, en la parte, yo creo que eso sería una novedad al turno.
+00:17:53 Orador 1
+Sí, al novedad al turno que coloque.
+00:17:55 Orador 1
+Eso solo lo puede hacer Natalia, que le asigne horas extras o recargos nocturnos o recargos dominicales.
+00:18:02 Orador 1
+Esas 3 deben permitirle la opción.
+00:18:04 Orador 1
+¿Por qué?
+00:18:05 Orador 1
+Porque todas tienen una novedad de nómina diferente.
+00:18:07 Orador 1
+El recargo nocturno se paga diferente a la hora extra.
+00:18:11 Orador 1
+y al tiempo adicional.
+00:18:15 Orador 1
+Todas deben ir con autorización de gestión humana, entonces eso no pasa nada.
+00:18:19 Orador 1
+¿Por qué?
+00:18:19 Orador 1
+Porque sí me debe validar.
+00:18:21 Orador 1
+Por ejemplo, si yo le registro que Lucho será un dominical, valga la redundancia. Él debe registrar la huella, de forma que yo valide que eso s se dio.
+00:18:34 Orador 2
+¿Las horas nocturnas de qué horas empiezan?
+00:18:36 Orador 2
+¿Desde las 7.
+00:18:38 Orador 1
+6?
+00:18:38 Orador 1
+El recargo nocturno empieza desde las 7 de la noche.
+00:18:41 Orador 2
+Hasta las 6 de la mañana.
+00:18:43 Orador 2
+En cambios festivos también.
+00:18:47 Orador 1
+Y los dominicales, pues esa lo tomaría desde el calendario, validarle que la fecha sea un domingo, no puedo asignarle un dominical a un día diferente.
+00:18:55 Orador 1
+O sea, no puedo decir que usted hará un dominical un sábado.
+00:18:58 Orador 1
+Eso es una validación.
+00:19:02 Orador 2
+Agregar validaciones de fechas.
+00:19:03 Orador 1
+Sí, entonces de esas 3 novedades debe aparecer el registro.
+00:19:08 Orador 1
+¿Qué es lo otro?
+00:19:14 Orador 1
+Se puede dar que la persona por eso le decía que esos tu no sé cómo lo podemos controlar.
+00:19:21 Orador 1
+Hay personas acá como yo que tienen un rol administrativo y un rol docente.
+00:19:29 Orador 1
+Entonces en mi rol administrativo yo tengo un usuario, un horario y en mi rol docente tengo otro horario.
+00:19:36 Orador 1
+El sistema me debe permitir a mí realizar esos 2 registros.
+00:19:44 Orador 2
+¿Se podría regar aquí si tienen error los roles?
+00:19:50 Orador 1
+Yo creería que al cargar la plantilla Natalia debe cargar la persona doble vez Eso.
+00:19:58 Orador 2
+Genera un duplicado Sí,
+00:20:00 Orador 1
+eso va generando un duplicado porque el ID es el mismo No, ahí tiene que ser directamente No, pero entonces como el horario, no
+00:20:08 Orador 1
+Como el horario, como usted el horario le va a hacer modificaciones, la o sea, lo único que va a tener modificaciones o asignaciones diferentes es el horario.
+00:20:15 Orador 1
+Lo que el sistema me debe permitir es tener varias modificaciones en mi horario.
+00:20:20 Orador 1
+Por ejemplo, yo le voy a mi horario, dice Edison Hernández, jefe de TI, debe entrar de 7 de la mañana a 12 y de 2 a 7, pero a ese horario le voy a asignar una modificación, pero los sábados.
+00:20:34 Orador 1
+Tiene un horario de 7 de la mañana a 4 de la tarde porque es profesor de posgrados.
+00:20:41 Orador 1
+¿Por qué le digo?
+00:20:42 Orador 1
+Porque hay profesores como Germán Orlando, como Evelyn, en los que ellos son profesores ora cátedra.
+00:20:49 Orador 1
+Entonces ellos tienen novedades diferentes en el sistema.
+00:20:52 Orador 1
+Por ejemplo, Germán Orlando tendría una novedad que con su horario de jefe de registro y control ingresaría a las 8 de la mañana.
+00:21:01 Orador 1
+Pero adicional, él ya debería estar acá en la universidad desde las 6 porque de 6 a 8 es profesor cátedra.
+00:21:09 Orador 1
+Entonces pilas con las novedades porque eso nos toca validarlo muy bien que el sistema tome esas novedades.
+00:21:14 Orador 2
+Sería aquí poner horario de rol administrativo y una sección aparte con el de cátedra.
+00:21:27 Orador 1
+Por eso, pero es que recuerde que la plantilla se va a hacer una sola vez.
+00:21:31 Orador 1
+Y se carga a principio de cada semestre, se carga esa plantilla.
+00:21:37 Orador 1
+Entonces, las asignaciones de los profesores se van dando después del cargue de esa plantilla.
+00:21:43 Orador 1
+Si, por ejemplo, mi cargo, mi usuario, mi horario normal, lo cargaron desde enero del 13 de enero, 9 de enero que entré yo acá, pero la novedad de la cátedra de posgrados se dio la semana pasada.
+00:21:59 Orador 1
+Sí ve.
+00:22:00 Orador 1
+Entonces por eso digo que eso es más una novedad que una asignación.
+00:22:04 Orador 1
+Entonces habría que lo que pasa es que si tiene que verificar, o sea, si una persona puede tener varias novedades en ese horario, entonces tendría que mirar cómo eso lo maneja en la base de datos, porque si le puede generar ahí un bloqueo, porque por ejemplo, en mi caso yo podría generar 3 o cuatro novedades.
+00:22:30 Orador 1
+Sí, esto que fue lo otro, bueno, uno de los horarios de reporte, todas las personas deben marcar, los 3 usuarios, a la ingeniera Nancy también dejarle el mismo usuario de super administrador.
+00:22:44 Orador 1
+Yo creo que serían 3 tipos de usuarios: el usuario super administrador, el usuario digámosle administrador, que sería de gestión humana y un usuario operativo como para que.
+00:22:57 Orador 1
+que saque reportes solamente.
+00:23:07 Orador 1
+Y el dashboard dejar claro en el dashboard.
+00:23:10 Orador 1
+Ah bueno, ese dashboard me lo puede hacer con cualquier cargue de fechas.
+00:23:15 Orador 1
+Ah bueno, no sé, creo que s, es as.
+00:23:18 Orador 1
+Yo creo que por ahora validé esto y luego subimos y mostramos que subo.
+00:23:22 Orador 2
+Una cosa, al dashboard le pongo que genere un reporte de un día a tres día.
+00:23:29 Orador 1
+Sí, eso lo iba a decir.
+00:23:31 Orador 1
+el dashboard que me permita tener ese rango de fechas.
+00:23:33 Orador 2
+Aquí únicamente genera el 22.
+00:23:39 Orador 1
+Y no sé si se pueda validar que el dashboard me habilite.
+00:23:44 Orador 1
+Por ejemplo, si no hay reportes del 2020, para que veamos al 2020.
+00:23:48 Orador 1
+Si se puede, si no, no, es algo.
+00:23:51 Orador 1
+O por lo menos
+00:23:53 Orador 1
+Que el me valide en esta fecha no hay reporte, así no se encontró registro del sistema para esta fecha.
+00:23:59 Orador 1
+Yo creo que está bien, no nada más póngale la casilla desde cuando hasta cuando y si no encuentra, pues que genere esto.
+00:24:04 Orador 2
+O puedo hacer que bloquee por ejemplo así.
+00:24:08 Orador 1
+Me parece bien que bloquee los 2 das que no, que no en los que no hay reportes, más bien colocarle un mensajito donde diga.
+00:24:18 Orador 1
+Los días inhabilitados no contienen información o tal cosa.
+00:24:23 Orador 2
+No, pero es que al regarle aquí el mensaje no se podría.
+00:24:26 Orador 1
+No, yo sé que no se puede.
+00:24:27 Orador 1
+De pronto una nota en el caso, un mensajito así como ese.
+00:24:33 Orador 1
+Sí, yo quería que con eso ahí tiene y estoy revisando.
+00:24:36 Orador 1
+Eso sería todo, por ahora sí.
+

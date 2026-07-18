@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Guía de Usuario - Sistema Integrado de Control de Asistencia (SICA)</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
+
+        :root {
+            --ucc-cyan: #00acc9;
+            --ucc-green: #80ba27;
+            --ucc-dark: #132740;
+            --ucc-gray: #5f5e5e;
+            --text-color: #333;
+            --bg-light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: var(--bg-light);
+        }
+
+        h1 {
+            color: var(--ucc-dark);
+            border-bottom: 4px solid var(--ucc-cyan);
+            padding-bottom: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        h2 {
+            color: var(--ucc-dark);
+            margin-top: 40px;
+            border-left: 5px solid var(--ucc-green);
+            padding-left: 15px;
+            font-weight: 700;
+        }
+
+        code {
+            background: #e9ecef;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Consolas', monospace;
+            color: #d63384;
+        }
+
+        .note {
+            background: #fff;
+            border-left: 5px solid var(--ucc-cyan);
+            padding: 20px;
+            margin: 25px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            border-radius: 0 8px 8px 0;
+        }
+
+        .note strong {
+            color: var(--ucc-cyan);
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                font-size: 11pt;
+                background: white;
+            }
+
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="no-print"
+        style="background: #fff3cd; color: #856404; padding: 15px; margin-bottom: 20px; border: 1px solid #ffeeba; border-radius: 4px; text-align: center;">
+        <strong>Para guardar como PDF:</strong> Presiona <kbd>Ctrl + P</kbd> (o Cmd + P en Mac) y selecciona "Guardar
+        como PDF" en el destino.
+    </div>
+
+    <h1>Guía de Uso - Sistema Integrado de Control de Asistencia (SICA)</h1>
+    <p>Documento de referencia para la gestión de asistencia del personal de la Universidad Cooperativa de Colombia
+        (UCC).</p>
+
+    <h2>1. Configuración Inicial</h2>
+    <p>El sistema se encuentra instalado en la ruta del servidor <code>c:\Apache24\htdocs\SICA</code>.</p>
+    <div class="note">
+        <strong>Nota:</strong> Si es la primera ejecución, asegúrese de que la base de datos ha sido creada
+        correctamente mediante el script de instalación automática.
+    </div>
+
+    <h2>2. Acceso al Sistema</h2>
+    <p>Para ingresar al sistema, utilice sus credenciales institucionales:</p>
+    <ul>
+        <li><strong>Usuario:</strong> Ingrese únicamente su usuario corto (ej: <code>keiner.angarita</code>). El sistema
+            descartará automáticamente cualquier dominio si se incluye.</li>
+        <li><strong>Contraseña:</strong> La contraseña asignada por el administrador.</li>
+    </ul>
+
+    <h2>3. Panel de Control (Dashboard)</h2>
+    <p>Al iniciar sesión, visualizará el <strong>Resumen de Asistencia</strong>:</p>
+    <ul>
+        <li><strong>Selector de Fechas:</strong> En la parte superior derecha, puede seleccionar una fecha específica para consultar el histórico.</li>
+        <li><strong>Filtros Interactivos (Nuevo):</strong> Puede hacer clic en los paneles de categorías (Llegadas Tarde, Marcadas Tarde, A Tiempo o Ausencias) para desplegar una tabla con el nombre y cargo de los colaboradores en ese estado.</li>
+        <li><strong>Gráfica Dinámica:</strong> La gráfica central se actualiza resaltando el segmento de la categoría seleccionada y mostrando el conteo exacto en el círculo central.</li>
+    </ul>
+
+    <h2>3. Gestión de Horarios</h2>
+    <p>Antes de registrar empleados, es fundamental definir los horarios de trabajo:</p>
+    <ol>
+        <li>Navegue a la sección <strong>Horarios</strong> en el menú superior.</li>
+        <li>Haga clic en <strong>+ Nuevo Horario</strong>.</li>
+        <li>Defina el nombre (ej: "Administrativo 8-12, 2-6") y las horas de entrada/salida para los periodos de <strong>Mañana (AM)</strong> y <strong>Tarde (PM)</strong> si aplica.</li>
+        <li><strong>Nota:</strong> Se ha eliminado el margen de tolerancia. Cualquier marca realizada después de la hora de entrada teórica será considerada como "Llegada Tarde".</li>
+    </ol>
+
+    <h2>3. Gestión de Empleados</h2>
+    <p>Para dar de alta al personal:</p>
+    <ol>
+        <li>Vaya a la sección <strong>Empleados</strong>.</li>
+        <li>Seleccione <strong>+ Nuevo Empleado</strong>.</li>
+        <li>Complete la información requerida.
+            <ul>
+                <li><strong>Documento:</strong> Este campo es crítico. Debe coincidir exactamente con el ID numérico que
+                    el empleado utiliza en el dispositivo biométrico.</li>
+                <li><strong>Horario:</strong> Asigne el horario que le corresponde por defecto.</li>
+                <li><strong>Turnos Rotativos:</strong> En la sección inferior puede asignar horarios específicos para rangos de fechas definidos. Esto es ideal para personal con cambios de turno quincenales o mensuales.</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>4. Carga Masiva (Biométricos)</h2>
+    <p>El sistema procesa únicamente archivos de Excel en formato <strong>.xlsx</strong>:</p>
+    <ol>
+        <li>Exporte el log de asistencia desde el software del biométrico en formato <strong>.xlsx</strong>.</li>
+        <li>Asegúrese de que el archivo tenga el siguiente formato de columnas:
+            <br><code>Documento, Fecha (AAAA-MM-DD), Hora (HH:MM:SS)</code>
+        </li>
+        <li>Vaya a la opción <strong>Carga Masiva</strong> en el menú.</li>
+        <li>Seleccione el archivo <strong>.xlsx</strong> y pulse <strong>Procesar</strong>.</li>
+    </ol>
+    <p>El sistema analizará cada fila del archivo Excel y determinará automáticamente si es una entrada o salida basándose en la primera
+        y última marca del día.</p>
+
+    <h2>5. Reportes y Exportación</h2>
+    <p>Para visualizar y descargar la información:</p>
+    <ol>
+        <li>Acceda a <strong>Reportes</strong>.</li>
+        <li>Use los filtros de fecha para seleccionar el periodo deseado (quincena, mes, etc.).</li>
+        <li>Revise los indicadores visuales:
+            <ul>
+                <li><span
+                        style="color: #856404; background: #ffeeba; padding: 2px 5px; border-radius: 3px;">Tarde</span>:
+                    Llegó después de la hora exacta de entrada.</li>
+                <li><span
+                        style="color: #721c24; background: #f8d7da; padding: 2px 5px; border-radius: 3px;">Incompleto</span>:
+                    Falta marcar entrada o salida.</li>
+                <li><span style="color: #155724; background: #d4edda; padding: 2px 5px; border-radius: 3px;">OK</span>:
+                    Asistencia correcta.</li>
+            </ul>
+        </li>
+        <li>Para generar un archivo Excel, use la opción de exportación disponible en la pantalla de reportes.</li>
+    </ol>
+
+    <footer
+        style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; text-align: center; font-size: 0.9em; color: #666;">
+        &copy;
+        <?php echo date('Y'); ?> Universidad Cooperativa de Colombia - Sistema Integrado de Control de Asistencia (SICA)
+    </footer>
+</body>
+
+</html>
