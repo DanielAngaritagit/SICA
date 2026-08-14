@@ -45,6 +45,4 @@ Este sistema ha sido diseñado bajo los estándares de calidad de la **Universid
 *   **Año:** 2026
 *   **Licencia:** Uso exclusivo institucional.
 
-> [!TIP]
-> **Recuerda:** Siempre que generes un reporte de asistencia, el archivo se guardará automáticamente en la carpeta de descargas del servidor para tu comodidad.
->Imagen del proyecto:<img width="1899" height="870" alt="image" src="https://github.com/user-attachments/assets/78e80fe5-72f0-480e-b86d-6478cea6821c" />
+Imagen del proyecto:<img width="1899" height="870" alt="image" src="https://github.com/user-attachments/assets/78e80fe5-72f0-480e-b86d-6478cea6821c" />
