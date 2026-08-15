@@ -26,6 +26,11 @@ define('DB_PORT', getenv('DB_PORT') ?: '5432');
 define('DB_USER', getenv('DB_USER') ?: 'postgres');
 define('DB_PASS', $dbPassEnv !== false ? $dbPassEnv : ($dbPassLocal ?? null));
 define('DB_NAME', getenv('DB_NAME') ?: 'sica_db');
+// 'prefer' es el valor por defecto real de libpq (usa SSL si el servidor lo ofrece, si no sigue
+// sin SSL) — se deja explícito y configurable en vez de implícito. Neon (y casi cualquier host en
+// la nube) exige SSL; en local, Postgres normalmente no lo tiene configurado y sigue conectando
+// igual bajo 'prefer'.
+define('DB_SSLMODE', getenv('DB_SSLMODE') ?: 'prefer');
 
 if (DB_PASS === null) {
     die("<div style='font-family:sans-serif; padding:20px; border:1px solid #cc0000; background:#fff5f5; border-radius:8px; color:#660000;'>
@@ -41,7 +46,7 @@ date_default_timezone_set('America/Bogota');
 
 try {
     // DSN para PostgreSQL
-    $dsn = "pgsql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=" . DB_NAME;
+    $dsn = "pgsql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=" . DB_NAME . ";sslmode=" . DB_SSLMODE;
     $options = [
         PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
@@ -55,7 +60,7 @@ try {
 }
 catch (PDOException $e) {
     try {
-        $dsn_no_db = "pgsql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=postgres";
+        $dsn_no_db = "pgsql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=postgres;sslmode=" . DB_SSLMODE;
         $pdo_init = new PDO($dsn_no_db, DB_USER, DB_PASS);
         $pdo_init->exec("CREATE DATABASE " . DB_NAME);
 

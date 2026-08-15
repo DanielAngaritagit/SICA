@@ -154,5 +154,5 @@ INSERT INTO tipos_novedad (codigo, nombre, categoria, afecta_tardanza) VALUES
 ('PER-NRE', 'Permiso No Remunerado', 'Vacaciones y Permisos', false),
 ('PER-SIN', 'Permiso Sindical', 'Vacaciones y Permisos', false),
 ('FAL-INJ', 'Falta Injustificada', 'Faltas y Retardos', true),
-('RET-JUS', 'Retardo Justificado', 'Faltas y Retardos', false);
+('RET-JUS', 'Retardo Justificado', 'Faltas y Retardos', false)
 ON CONFLICT (codigo) DO NOTHING;
