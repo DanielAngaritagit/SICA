@@ -1,0 +1,11 @@
+<?php
+/**
+ * Plantilla para el desarrollo local — copia este archivo a "db.local.php" (sin ".example")
+ * y pon tu contraseña real de PostgreSQL local ahí. "db.local.php" NO se sube al repositorio
+ * (está en .gitignore), así que tu contraseña real nunca queda en git.
+ *
+ * En un servidor (producción) esto no se usa — ahí la contraseña se configura con la variable
+ * de entorno DB_PASS, ver README.md / la guía de despliegue.
+ */
+
+$dbPassLocal = 'tu-contraseña-local-de-postgres';

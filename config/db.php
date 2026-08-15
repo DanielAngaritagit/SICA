@@ -8,12 +8,33 @@
  * @year        2026
  */
 
-// Configuración de la base de datos (PostgreSQL)
-define('DB_HOST', 'localhost');
-define('DB_PORT', '5432');
-define('DB_USER', 'postgres');
-define('DB_PASS', 'Msi06022006'); // El usuario debe ajustar su contraseña
-define('DB_NAME', 'sica_db');
+// Configuración de la base de datos (PostgreSQL) — nunca hardcodeada en este archivo, que sí
+// se sube al repositorio. Se lee de variables de entorno (así funciona en cualquier servidor,
+// incluido un hosting remoto donde "localhost" no significa nada); en desarrollo local, si no
+// hay variables de entorno configuradas, se completa con config/db.local.php (no versionado,
+// ver config/db.local.php.example).
+$dbPassEnv = getenv('DB_PASS');
+if ($dbPassEnv === false) {
+    $localConfigPath = __DIR__ . '/db.local.php';
+    if (file_exists($localConfigPath)) {
+        require $localConfigPath; // debe definir $dbPassLocal
+    }
+}
+
+define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+define('DB_PORT', getenv('DB_PORT') ?: '5432');
+define('DB_USER', getenv('DB_USER') ?: 'postgres');
+define('DB_PASS', $dbPassEnv !== false ? $dbPassEnv : ($dbPassLocal ?? null));
+define('DB_NAME', getenv('DB_NAME') ?: 'sica_db');
+
+if (DB_PASS === null) {
+    die("<div style='font-family:sans-serif; padding:20px; border:1px solid #cc0000; background:#fff5f5; border-radius:8px; color:#660000;'>
+            <h3>Falta configurar la base de datos</h3>
+            <p>No se encontró la contraseña de PostgreSQL. En desarrollo local, copia
+            <code>config/db.local.php.example</code> a <code>config/db.local.php</code> y complétalo.
+            En un servidor, configura la variable de entorno <code>DB_PASS</code>.</p>
+        </div>");
+}
 
 // Normalización de entorno
 date_default_timezone_set('America/Bogota');

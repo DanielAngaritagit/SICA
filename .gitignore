@@ -1,6 +1,12 @@
 # Excluir un archivo Gemini CLI
 GEMINI.md
 
+# Contraseña real de la base de datos local — nunca al repo (ver config/db.local.php.example)
+config/db.local.php
+
+# Historial de conversación con Claude/Jarvis (no debe subirse al repo)
+.claude/HISTORIAL_CONVERSACION.md
+
 # Excluir todos los archivos de Python
 *.py
 
