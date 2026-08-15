@@ -1,0 +1,5 @@
+# Los scripts de shell tienen que mantener saltos de línea LF siempre, incluso viniendo de
+# Windows (donde core.autocrlf normalmente los convertiría a CRLF) — un CRLF ahí rompe el script
+# dentro del contenedor Linux ("/bin/sh^M: bad interpreter").
+*.sh text eol=lf
+Dockerfile text eol=lf
