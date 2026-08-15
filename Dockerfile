@@ -7,10 +7,13 @@ FROM php:8.3-apache
 RUN apt-get update && apt-get install -y --no-install-recommends \
         libpq-dev libzip-dev libicu-dev libfreetype6-dev libjpeg62-turbo-dev libpng-dev libxml2-dev libonig-dev unzip \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install pdo pdo_pgsql pgsql mbstring zip gd intl xml dom \
-    && docker-php-ext-install simplexml xmlreader xmlwriter \
+    && docker-php-ext-install pdo pdo_pgsql pgsql mbstring zip gd intl \
     && a2enmod rewrite \
     && rm -rf /var/lib/apt/lists/*
+# xml, dom, simplexml, xmlreader y xmlwriter NO se instalan — la imagen base php:8.3-apache ya
+# las trae compiladas (confirmado con el aviso "simplexml (simplexml) is already loaded!" al
+# intentar reconstruirlas). Intentar reinstalarlas rompía el build por un header interno de dom
+# (ext/dom/dom_ce.h) que no queda expuesto entre extensiones al recompilarlas por separado.
 
 WORKDIR /var/www/html
 COPY . .
