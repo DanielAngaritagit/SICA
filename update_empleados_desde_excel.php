@@ -209,4 +209,3 @@ if (file_exists($file2)) {
 echo "\n--- SINCRONIZACIÓN FINALIZADA ---\n";
 echo "Actualizados: $actualizados\n";
 echo "Nuevos: $creados\n";
-?>

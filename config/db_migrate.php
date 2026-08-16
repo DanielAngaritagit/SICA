@@ -73,4 +73,3 @@ try {
 } catch (PDOException $e) {
     error_log("Error de migración SICA: " . $e->getMessage());
 }
-?>

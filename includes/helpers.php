@@ -606,5 +606,3 @@ function calcular_tasa_impuntualidad(
     
     return $resultado;
 }
-?>
-

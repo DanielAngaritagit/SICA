@@ -49,4 +49,3 @@ function restrictTo($roles)
         die("Acceso denegado. No tienes permisos para ver esta página.");
     }
 }
-?>

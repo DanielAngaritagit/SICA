@@ -310,4 +310,4 @@ function addRotativoRow() {
 console.log("%c Desarrollado por Keiner Daniel Bautista Angarita para la Universidad Cooperativa de Colombia sede Bucaramanga 2026", "background: #222; color: #7e01bcff; font-size: 20px; font-weight: bold;");
 </script>
 
-<?php include 'includes/footer.php'; ?>
+<?php include 'includes/footer.php';

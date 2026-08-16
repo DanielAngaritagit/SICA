@@ -190,4 +190,4 @@ foreach ($empleados as $emp) {
     }
 </style>
 
-<?php include 'includes/footer.php'; ?>
+<?php include 'includes/footer.php';

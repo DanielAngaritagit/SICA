@@ -1318,4 +1318,4 @@ function guardarAsistenciaAgrupada($agrupado, $pdo)
     </form>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php include 'includes/footer.php';

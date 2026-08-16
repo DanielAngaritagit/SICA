@@ -452,4 +452,3 @@ if ($export2610) {
 }
 
 echo "\n=== PROCESO FINALIZADO ===\n";
-?>

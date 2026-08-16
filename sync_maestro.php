@@ -130,4 +130,3 @@ echo "<br><br><a href='novedades.php' style='color:#666;'>← Volver al Módulo 
 echo "</div>";
 
 echo "</div>"; // Cerrar Card
-?>

@@ -983,4 +983,4 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 
 <?php include 'includes/date_restriction.php'; ?>
-<?php include 'includes/footer.php'; ?>
+<?php include 'includes/footer.php';
