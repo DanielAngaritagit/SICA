@@ -4,6 +4,9 @@ GEMINI.md
 # Contraseña real de la base de datos local — nunca al repo (ver config/db.local.php.example)
 config/db.local.php
 
+# Credenciales reales del entorno — nunca al repo (ver .env.example)
+.env
+
 # Historial de conversación con Claude/Jarvis (no debe subirse al repo)
 .claude/HISTORIAL_CONVERSACION.md
 
