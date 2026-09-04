@@ -5,3 +5,7 @@ Options -Indexes
 <FilesMatch "\.(sql|env|log|md)$">
     Require all denied
 </FilesMatch>
+
+# Nunca mostrar errores de PHP (rutas, consultas, versiones) al usuario final; solo registrarlos.
+php_flag display_errors off
+php_flag log_errors on

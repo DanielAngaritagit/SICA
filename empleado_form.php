@@ -59,6 +59,7 @@ if ($empleado) {
 
 // Procesar formulario
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $canEdit) {
+    validarTokenCsrf();
     $id = clean_int($_POST['id'] ?? 0);
     $nombre = clean_input($_POST['nombre'] ?? '');
     $documento = clean_input($_POST['documento'] ?? '');
@@ -194,6 +195,7 @@ if (isset($_GET['success'])) $success = "Colaborador registrado exitosamente.";
         <?php if ($success): ?><div class="alert alert-success"><i class="fas fa-check-circle"></i> <?php echo $success; ?></div><?php endif; ?>
 
         <form method="POST" action="">
+            <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
             <input type="hidden" name="id" value="<?php echo $empleado['id'] ?? 0; ?>">
 
             <div class="section-title"><i class="fas fa-id-card"></i> Información Básica e Institucional</div>

@@ -10,6 +10,7 @@
 
 require_once 'config/db.php';
 require_once 'includes/session_manager.php';
+require_once 'includes/session_config.php';
 
 session_start();
 

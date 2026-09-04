@@ -828,7 +828,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const aTarde = <?php echo $stats['tardes']; ?>;
     const sinMarca = <?php echo $stats['sin_marca']; ?>;
     const ausencias = <?php echo $stats['ausencias']; ?>;
-    const catFiltro = '<?php echo $cat_filtro; ?>';
+    const catFiltro = <?php echo json_encode($cat_filtro); ?>;
     const centerValue = document.getElementById('centerValue');
     const centerLabel = document.getElementById('centerLabel');
     const totalEmps = <?php echo $total; ?>;

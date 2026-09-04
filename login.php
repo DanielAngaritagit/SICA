@@ -17,7 +17,8 @@
 require_once 'config/db.php';
 require_once 'config/db_migrate.php';
 require_once 'includes/session_manager.php';
-session_start();
+require_once 'includes/csrf.php'; // ya deja la sesión iniciada
+require_once 'includes/login_throttle.php';
 
 $error = '';
 $message = '';
@@ -31,6 +32,8 @@ if ($reason === 'inactivity') {
 }
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+    validarTokenCsrf();
+
     $usuario = trim($_POST['usuario']);
     $password = $_POST['password'];
 
@@ -43,7 +46,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $stmt->execute([$usuario]);
     $user = $stmt->fetch();
 
-    if ($user && password_verify($password, $user['password'])) {
+    $segundosBloqueo = segundosBloqueoLogin($pdo, $usuario);
+
+    if ($segundosBloqueo > 0) {
+        $minutos = (int) ceil($segundosBloqueo / 60);
+        $error = "Demasiados intentos fallidos. Por seguridad, intenta de nuevo en $minutos minuto(s).";
+    } elseif ($user && password_verify($password, $user['password'])) {
+        limpiarIntentosLogin($pdo, $usuario);
         // Registrar la nueva sesión (cierra las anteriores automáticamente)
         $reg = registerActiveSession($pdo, $user['id'], $user['nombre'], $user['rol']);
         if ($reg === true) {
@@ -61,6 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $error = "Error al iniciar sesión. Por favor, intente de nuevo.";
         }
     } else {
+        registrarIntentoFallidoLogin($pdo, $usuario);
         $error = "Usuario o contraseña incorrectos.";
     }
 }
@@ -319,6 +329,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <?php endif; ?>
 
             <form method="POST">
+                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
                 <div class="input-group">
                     <label>Usuario / Correo UCC</label>
                     <div class="input-wrapper">

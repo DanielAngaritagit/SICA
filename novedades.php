@@ -52,6 +52,7 @@ function es_rango_nocturno_valido($horaInicio, $horaFin) {
 
 // Procesar Registro/Edición
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    validarTokenCsrf();
     if (!$canManageNovedades) {
         $error = 'Privilegios insuficientes para modificar novedades.';
     } else {
@@ -311,6 +312,7 @@ function get_novedad_icon($codigo) {
             </div>
             
             <form method="POST" id="main-form">
+                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
                 <input type="hidden" name="id_novedad" id="id_novedad" value="0">
                 
                 <div class="grid-2-cols">

@@ -8,12 +8,14 @@
  * @year        2026
  */
 
+require_once dirname(__FILE__) . '/session_config.php';
 session_start();
 
 // Cargar configuración de BD y gestor de sesiones
 require_once dirname(__FILE__) . '/../config/db.php';
 require_once dirname(__FILE__) . '/../config/db_migrate.php';
 require_once dirname(__FILE__) . '/session_manager.php';
+require_once dirname(__FILE__) . '/csrf.php';
 
 // Si no hay sesión, redirigir al login (a menos que ya estemos en login.php)
 if (!isset($_SESSION['user_id']) && basename($_SERVER['PHP_SELF']) != 'login.php') {

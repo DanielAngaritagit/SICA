@@ -158,6 +158,7 @@ if ($mostrar_informe_original) {
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'guardar_observacion') {
     header('Content-Type: application/json; charset=utf-8');
+    validarTokenCsrf();
     $id_asistencia = clean_int($_POST['id_asistencia'] ?? 0);
     $id_empleado = clean_int($_POST['id_empleado'] ?? 0);
     $fecha = clean_input($_POST['fecha'] ?? '');

@@ -19,9 +19,11 @@ $success = '';
 
 // --- LÓGICA DE PROCESAMIENTO ---
 
-// Procesar eliminación
-if (isset($_GET['delete'])) {
-    $id_eliminar = filter_var($_GET['delete'], FILTER_VALIDATE_INT);
+// Procesar eliminación (POST + token CSRF — antes era un simple link GET, que cualquier
+// página externa podía disparar sin que el admin hiciera nada más que cargarla).
+if ($_SERVER['REQUEST_METHOD'] == 'POST' && ($_POST['action'] ?? '') === 'delete') {
+    validarTokenCsrf();
+    $id_eliminar = filter_var($_POST['id'] ?? '', FILTER_VALIDATE_INT);
 
     if (!$id_eliminar) {
         $error = "ID de usuario inválido.";
@@ -43,6 +45,7 @@ if (isset($_GET['delete'])) {
 
 // Procesar formulario de creación
 if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['action']) && $_POST['action'] == 'create') {
+    validarTokenCsrf();
     $nombre = trim($_POST['nombre'] ?? '');
     $usuario = trim($_POST['usuario'] ?? '');
     $password = $_POST['password'] ?? '';
@@ -260,6 +263,7 @@ endif; ?>
                 Nuevo Registro
             </h3>
             <form method="POST">
+                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
                 <input type="hidden" name="action" value="create">
                 <div class="form-group">
                     <label>Nombre Completo</label>
@@ -325,9 +329,12 @@ endif; ?>
                                 </td>
                                 <td style="text-align: center; padding-right: 30px;">
                                     <?php if ($u['id'] != $_SESSION['user_id']): ?>
-                                        <a href="?delete=<?php echo $u['id']; ?>" class="btn-delete" onclick="confirmarEliminarUsuario(event, this.href)">
-                                            Eliminar
-                                        </a>
+                                        <form method="POST" action="usuarios.php" style="display:inline;" onsubmit="return confirmarEliminarUsuario(event, this)">
+                                            <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
+                                            <input type="hidden" name="action" value="delete">
+                                            <input type="hidden" name="id" value="<?php echo (int) $u['id']; ?>">
+                                            <button type="submit" class="btn-delete">Eliminar</button>
+                                        </form>
                                     <?php
     else: ?>
                                         <span class="status-active">Sesión Activa</span>
@@ -347,15 +354,16 @@ endforeach; ?>
 <?php include 'includes/footer.php'; ?>
 
 <script>
-async function confirmarEliminarUsuario(event, url) {
+async function confirmarEliminarUsuario(event, form) {
     event.preventDefault();
     const confirmed = await SicaModal.confirm(
-        "Confirmar Eliminación", 
-        "¿Está seguro de revocar el acceso a este usuario? Esta acción no se puede deshacer.", 
+        "Confirmar Eliminación",
+        "¿Está seguro de revocar el acceso a este usuario? Esta acción no se puede deshacer.",
         true
     );
     if (confirmed) {
-        window.location.href = url;
+        form.submit();
     }
+    return false;
 }
 </script>

@@ -42,6 +42,7 @@ if (isset($_GET['id'])) {
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    validarTokenCsrf();
     // Sanitización
     $id_empleado = clean_int($_POST['id_empleado'] ?? 0);
     $fecha = clean_input($_POST['fecha'] ?? '');
@@ -177,6 +178,7 @@ if ($asistencia) {
     <?php if ($success): ?><div class="alert alert-success"><?php echo $success; ?></div><?php endif; ?>
 
     <form method="POST" action="">
+        <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
         <input type="hidden" name="id" value="<?php echo $asistencia['id'] ?? ''; ?>">
 
         <div id="horario-info" class="horario-preview">

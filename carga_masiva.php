@@ -5,9 +5,10 @@ require_once 'includes/attendance_rules.php';
 require_once 'includes/helpers.php';
 include 'includes/header.php';
 
-// DEPURACIÓN TEMPORAL
+// Los errores se registran en el log del servidor, nunca se muestran al usuario en producción.
 error_reporting(E_ALL);
-ini_set('display_errors', 1);
+ini_set('display_errors', 0);
+ini_set('log_errors', 1);
 
 // Restringir acceso
 restrictTo(['super_admin', 'admin', 'rrhh']);
@@ -41,6 +42,7 @@ $errores = 0; // Inicializar errores globalmente
 $muestreo_filas = []; // Para depuración visual
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_FILES['archivo_xlsx'])) {
+    validarTokenCsrf();
     $archivo = $_FILES['archivo_xlsx'];
 
     // Validación de tamaño (50MB)
@@ -52,32 +54,44 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_FILES['archivo_xlsx'])) {
         $tmp_name = $archivo['tmp_name'];
         $name = $archivo['name'];
 
-        $upload_dir = 'uploads/';
-        if (!is_dir($upload_dir)) {
-            if (!@mkdir($upload_dir, 0777, true)) {
-                $mensaje = "Error: No se pudo crear la carpeta de destino. Verifique los permisos en: " . realpath('.') . DIRECTORY_SEPARATOR . 'uploads';
+        // Validar extensión Y tipo MIME real del contenido (evita subir un
+        // ejecutable u otro archivo disfrazado con extensión .xlsx).
+        $ext = strtolower(pathinfo($name, PATHINFO_EXTENSION));
+        $mimeReal = (new finfo(FILEINFO_MIME_TYPE))->file($tmp_name);
+        $mimesXlsxPermitidos = [
+            'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+            'application/zip', // el .xlsx es internamente un .zip; algunos sistemas lo detectan así
+        ];
+
+        if ($ext !== 'xlsx' || !in_array($mimeReal, $mimesXlsxPermitidos, true)) {
+            $mensaje = "Error: El archivo debe ser un Excel (.xlsx) válido.";
+            $tipo_mensaje = 'danger';
+        }
+        else {
+            $upload_dir = 'uploads/';
+            if (!is_dir($upload_dir)) {
+                if (!@mkdir($upload_dir, 0777, true)) {
+                    $mensaje = "Error: No se pudo crear la carpeta de destino. Verifique los permisos en: " . realpath('.') . DIRECTORY_SEPARATOR . 'uploads';
+                    $tipo_mensaje = 'danger';
+                }
+            }
+
+            $target_file = $upload_dir . date('Ymd_His_') . preg_replace("/[^a-zA-Z0-9._-]/", "_", basename($name));
+
+            $moved = false;
+            if (php_sapi_name() === 'cli' || (isset($GLOBALS['is_cli_simulated']) && $GLOBALS['is_cli_simulated'])) {
+                $moved = @copy($tmp_name, $target_file);
+            } else {
+                $moved = @move_uploaded_file($tmp_name, $target_file);
+            }
+
+            if (empty($mensaje) && !$moved) {
+                $mensaje = "Error: No se pudo mover el archivo al servidor. Verifique el tamaño máximo de carga y permisos de la carpeta 'uploads/'.";
                 $tipo_mensaje = 'danger';
             }
-        }
-        
-        $target_file = $upload_dir . date('Ymd_His_') . preg_replace("/[^a-zA-Z0-9._-]/", "_", basename($name));
-        
-        $moved = false;
-        if (php_sapi_name() === 'cli' || (isset($GLOBALS['is_cli_simulated']) && $GLOBALS['is_cli_simulated'])) {
-            $moved = @copy($tmp_name, $target_file);
-        } else {
-            $moved = @move_uploaded_file($tmp_name, $target_file);
-        }
-        
-        if (empty($mensaje) && !$moved) {
-            $mensaje = "Error: No se pudo mover el archivo al servidor. Verifique el tamaño máximo de carga y permisos de la carpeta 'uploads/'.";
-            $tipo_mensaje = 'danger';
-        }
 
-        $ext = strtolower(pathinfo($name, PATHINFO_EXTENSION));
-        if ($ext !== 'xlsx') {
-            $mensaje = "Error: El archivo debe tener extensión .xlsx.";
-            $tipo_mensaje = 'danger';
+        if (!empty($mensaje)) {
+            // mkdir o move fallaron: no intentar procesar un archivo que no llegó a destino.
         }
         else {
             $procesados = 0;
@@ -202,6 +216,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_FILES['archivo_xlsx'])) {
                 }
                 $tipo_mensaje = 'danger';
             }
+        }
         }
 
         // Construir mensaje final
@@ -1306,6 +1321,7 @@ function guardarAsistenciaAgrupada($agrupado, $pdo)
     </div>
 
     <form method="POST" enctype="multipart/form-data" style="border: 2px dashed #ccc; padding: 50px; text-align: center; border-radius: 12px; background: #fff; transition: all 0.3s;" onmouseover="this.style.borderColor='var(--ucc-blue)'" onmouseout="this.style.borderColor='#ccc'">
+        <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
         <div style="text-align: center;">
             <i class="fas fa-magic" style="font-size: 48px; color: var(--ucc-blue); margin-bottom: 15px;"></i><br>
             <label for="archivo_xlsx" style="font-weight: bold; display: block; margin-bottom: 15px; font-size: 1.2rem;">Sube tu archivo Excel (.xlsx) para procesar</label>

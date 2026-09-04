@@ -36,12 +36,18 @@ function cleanTimeFormat($val) {
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['archivo_excel'])) {
+    validarTokenCsrf();
     $archivo = $_FILES['archivo_excel'];
     
     if ($archivo['error'] === UPLOAD_ERR_OK) {
         $ext = strtolower(pathinfo($archivo['name'], PATHINFO_EXTENSION));
-        if ($ext !== 'xlsx') {
-            $error = 'Por favor sube un archivo Excel (.xlsx).';
+        $mimeReal = (new finfo(FILEINFO_MIME_TYPE))->file($archivo['tmp_name']);
+        $mimesXlsxPermitidos = [
+            'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+            'application/zip', // el .xlsx es internamente un .zip; algunos sistemas lo detectan así
+        ];
+        if ($ext !== 'xlsx' || !in_array($mimeReal, $mimesXlsxPermitidos, true)) {
+            $error = 'Por favor sube un archivo Excel (.xlsx) válido.';
         } else {
             try {
                 $spreadsheet = IOFactory::load($archivo['tmp_name']);
@@ -225,6 +231,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['archivo_excel'])) {
     </div>
 
     <form method="POST" enctype="multipart/form-data" style="margin-top:20px;">
+        <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(generarTokenCsrf()); ?>">
         <div class="form-group">
             <label>Archivo Excel (.xlsx)</label>
             <input type="file" name="archivo_excel" accept=".xlsx" class="form-control" required>
