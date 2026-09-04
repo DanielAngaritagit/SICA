@@ -1,0 +1,7 @@
+# Nunca listar el contenido de las carpetas (uploads/, database/, ARCHIVOS/, etc.)
+Options -Indexes
+
+# Nunca servir directamente archivos de datos/config/backups — solo debe leerlos el propio PHP
+<FilesMatch "\.(sql|env|log|md)$">
+    Require all denied
+</FilesMatch>

@@ -14,6 +14,9 @@
  * @year        2026
  */
 
+require_once 'includes/auth.php';
+restrictTo('super_admin');
+
 require_once 'config/db.php';
 
 header('Content-Type: text/html; charset=utf-8');

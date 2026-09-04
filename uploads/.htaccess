@@ -1,0 +1,5 @@
+# Los archivos subidos por usuarios nunca deben poder ejecutarse como código,
+# aunque alguien logre subir un .php disfrazado de otra extensión.
+<FilesMatch "\.(php|phtml|php[0-9]?|pht|phar)$">
+    Require all denied
+</FilesMatch>

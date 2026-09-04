@@ -17,7 +17,14 @@ require_once 'lib/SimpleXLSX.php';
 require_once 'includes/attendance_rules.php';
 require_once 'includes/helpers.php';
 
-function restrictTo($roles) {} // Mock para compatibilidad
+if (php_sapi_name() === 'cli') {
+    // Invocado por cron/consola: no hay sesión HTTP que validar, se confía en el acceso al servidor.
+    function restrictTo($roles) {}
+} else {
+    // Si alguien lo visita por navegador (en vez de ejecutarlo por consola), sí exige sesión de super_admin.
+    require_once 'includes/auth.php';
+    restrictTo('super_admin');
+}
 
 // --- Funciones de Utilidad (Sincronizadas con carga_masiva.php) ---
 

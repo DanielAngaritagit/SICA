@@ -8,6 +8,9 @@
  * @year        2026
  */
 
+require_once 'includes/auth.php';
+restrictTo('super_admin');
+
 require_once 'config/db.php';
 require_once 'vendor/autoload.php';
 

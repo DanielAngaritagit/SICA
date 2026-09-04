@@ -20,6 +20,9 @@
  * Daniel Angarita - UCC 2026
  */
 
+require_once 'includes/auth.php';
+restrictTo('super_admin');
+
 set_time_limit(0);
 ini_set('memory_limit', '2048M');
 

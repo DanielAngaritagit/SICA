@@ -7,6 +7,9 @@
  * @license     UCC - Universidad Cooperativa de Colombia sede Bucaramanga
  * @year        2026
  */
+require_once 'includes/auth.php';
+restrictTo('super_admin');
+
 require_once 'config/db.php';
 require_once 'includes/helpers.php';
 
