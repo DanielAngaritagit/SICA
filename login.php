@@ -354,7 +354,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
             <div class="footer-info">
                 Universidad Cooperativa de Colombia &copy; 2026<br>
-                <small>Sistema de Control de Asistencia</small>
+                <small>Sistema de Control de Asistencia</small><br>
+                <small>
+                    <a href="politica-privacidad.php" style="color:#666;">Datos personales</a> ·
+                    <a href="politica-seguridad.php" style="color:#666;">Seguridad</a> ·
+                    <a href="terminos-condiciones.php" style="color:#666;">Términos de uso</a>
+                </small>
             </div>
         </div>
     </div>

@@ -18,6 +18,11 @@
  */
  echo date('Y'); ?> Universidad Cooperativa de Colombia - Sistema Integrado de Control de Asistencia (SICA)</p>
                 <p style="font-size: 0.75rem;">Sede Bucaramanga | Institución de Educación Superior sujeta a inspección y vigilancia por el Ministerio de Educación Nacional</p>
+                <p style="font-size: 0.75rem;">
+                    <a href="politica-privacidad.php" target="_blank">Datos personales</a> ·
+                    <a href="politica-seguridad.php" target="_blank">Seguridad</a> ·
+                    <a href="terminos-condiciones.php" target="_blank">Términos de uso</a>
+                </p>
             </div>
         </div>
     </footer>
